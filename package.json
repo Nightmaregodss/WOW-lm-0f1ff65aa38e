@@ -112,5 +112,8 @@
     "terser": "^5.51.4",
     "typescript": "^7.0.2",
     "vue": "^3.5.47"
+  },
+  "optionalDependencies": {
+    "longmemory": "^2.1.6"
   }
 }
